@@ -1,0 +1,53 @@
+// The value can be only int, or enum but not string or any other type
+
+#include <iostream>
+
+const int pen {10};
+const int marker {20};
+const int eraser {30};
+const int rectangle {40};
+const int circle {50};
+const int ellipse {60};
+
+int main(){
+
+  int tool {circle};
+
+  switch (tool) {
+    case pen : {
+      std::cout << "Active tool is pen" << std::endl;
+    }
+    break;
+    
+    case marker : {
+      std::cout << "Active tool is marker" << std::endl;
+    }
+    break;
+    
+    case eraser : {
+      std::cout << "Active tool is eraser" << std::endl;
+    }
+    break;
+    
+    case rectangle : {
+      std::cout << "Active tool is rectangle" << std::endl;
+    }
+    break;
+    
+    case circle : {
+      std::cout << "Active tool is circle" << std::endl;
+    }
+    break;
+    
+    case ellipse : {
+      std::cout << "Active tool is ellipse" << std::endl;
+    }
+    break;
+
+    default : {
+      std::cout << "No Tool found!" <<std::endl;
+    }
+  }
+
+  return 0;
+}
