@@ -1,4 +1,4 @@
-// In C++ there is associativity and precidence That is The way in the direction of solving Um Caution or mathematical equation That we can control Using C++ and decide from this direction to vistroads and go and which One to solve first There are different precidence and different associativity.
+// In C++ there is associativity and precidence That is The way in the direction of solving Un Caution or mathematical equation That we can control Using C++ and decide from this direction to vistroads and go and which One to solve first There are different precidence and different associativity.
 
 #include <iostream>
 
@@ -23,4 +23,4 @@ int main(){
   return 0;
 }
 
-// Summary: These rules Are predefined by               C++ And this is how C++                    evaluates calculations and                 equations You can also use                 brackets To specify Which                  Part to solve first in the                 equation Just like how we can              do in BODMAS.
+// Summary: These rules Are predefined by C++ And this is how C++ evaluates calculations and equations You can also use brackets To specify Which Part to solve first in the                 equation Just like how we can do in BODMAS.

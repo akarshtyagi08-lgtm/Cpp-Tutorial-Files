@@ -2,7 +2,7 @@
 
 /* This is a Multi Line Comment
 This can have as many lines as you want
-Yes Really and
+Yes, Really! and
 this really doesn't effects the program at all
 wanna see example?!
 */
